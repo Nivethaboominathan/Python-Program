@@ -25,3 +25,7 @@ print(student)
 print("keys:",list(student.keys()))
 print("values:",list(student.values()))
 print("items:",list(student.items()))
+
+#accessing through loops
+for key,value in student.items():
+    print(student)
