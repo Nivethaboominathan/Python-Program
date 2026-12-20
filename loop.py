@@ -62,7 +62,7 @@ b=[]
 i=0
 
 while i<len(num):
-   if (num[i]<=20):
+   if (num[i]>=20):
         b.append(num[i])
    i+=1
 
