@@ -42,4 +42,16 @@ def get_large_numbers(numbers):
 nums = [10, 25, 8, 42, 15, 30]
 print(get_large_numbers(nums))
 
+#using *args and **kwargs gives unlimited addition of arguments
+def add_all(*numbers):
+    return sum(numbers)
+print(add_all(10,20,30))
+
+#with **kwargs
+def record(**details):
+    for key,value in details.items():
+        print(f"{key}:{value}")
+        
+record(Name="anu",course="python",age=26)
+
 
