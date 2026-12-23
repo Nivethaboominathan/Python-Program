@@ -62,10 +62,11 @@ def get_even_number(numbers):
     while i<len(numbers):
         if(numbers[i]%2==0):
             new_list.append(numbers[i])
-            i+=1
-            return new_list
+        i+=1
+    return new_list
             
 b=get_even_number([1,2,3,4,5,6,7])
 print(b)
+    
     
 
