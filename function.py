@@ -74,7 +74,7 @@ def count_vowels(text):
     i=0
     count=0
     while i <len(text):
-        if text[i].lower in vowels:
+        if text[i].lower() in vowels:
             count+=1
         i+=1
     return count
