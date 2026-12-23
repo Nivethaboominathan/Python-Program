@@ -55,3 +55,17 @@ def record(**details):
 record(Name="anu",course="python",age=26)
 
 
+#combining function,loop, and list
+def get_even_number(numbers):
+    new_list=[]
+    i=0
+    while i<len(numbers):
+        if(numbers[i]%2==0):
+            new_list.append(numbers[i])
+            i+=1
+            return new_list
+            
+b=get_even_number([1,2,3,4,5,6,7])
+print(b)
+    
+
