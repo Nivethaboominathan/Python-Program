@@ -68,5 +68,15 @@ def get_even_number(numbers):
 b=get_even_number([1,2,3,4,5,6,7])
 print(b)
     
-    
+#counting vowels
+def count_vowels(text):
+    vowels="aeiou"
+    i=0
+    count=0
+    while i <len(text):
+        if text[i].lower in vowels:
+            count+=1
+        i+=1
+    return count
+print(count_vowels("python programming"))
 
