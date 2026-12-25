@@ -80,3 +80,19 @@ def count_vowels(text):
     return count
 print(count_vowels("python programming"))
 
+#find the maximum with user defined functions
+def find_max(num):
+    if not num:
+        return None
+    maximum=num[0]
+    i=0
+    while i<len(num):
+        if num[i]>maximum:
+            maximum=num[i]
+        i+=1
+    return maximum        
+        
+b=find_max([90,45,73,101,34])
+print(b)
+   
+
