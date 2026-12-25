@@ -28,7 +28,7 @@ print(c)
 
 c=my_text.rstrip()  
 print(c)
- #remove the space in right side
+#remove the space in right side
 
 d=my_text.count("o") 
 print(d)
@@ -40,15 +40,15 @@ print(e)
 
 f=my_text.endswith("!")  
 print(f)
- # returs true if the word end with !
+# returs true if the word end with !
 
 f=my_text.isdigit()  
 print(f)
- # returns true if the word contains only digit
+# returns true if the word contains only digit
 
 f=my_text.isalpha()
 print(f)
- # returns to if the word only contains alphabets
+# returns to if the word only contains alphabets
 
 
 f=my_text.isalnum()  
