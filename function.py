@@ -133,19 +133,25 @@ def rev_text(text):
 
 print(rev_text("python"))
 
-#simplest way
+
+# simplest way
 def reverse_text(text):
     return text[::-1]
+
+
 print(reverse_text("programming"))
 
-#removing duplicates
+
+# removing duplicates
 def unique_items(items):
-    result=[]
-    i=0
-    while i<len(items):
+    result = []
+    i = 0
+    while i < len(items):
         if items[i] not in result:
             result.append(items[i])
-        i+=1
+        i += 1
     return result
-b=unique_items(4,5,6,7,4,5,6,7)
+
+
+b = unique_items([4, 5, 6, 7, 4, 5, 6, 7])
 print(b)
